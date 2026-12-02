@@ -1,6 +1,6 @@
 module github.com/jxsl13/dawum
 
-go 1.21.1
+go 1.26.11
 
 require github.com/stretchr/testify v1.8.4
 
