@@ -28,7 +28,7 @@ func GetData(ctx context.Context, os ...Option) (*dto.Data, error) {
 		}
 	}
 
-	return getDataWithClient(ctx, http.DefaultClient)
+	return getDataWithClient(ctx, opts.client)
 }
 
 func getDataWithClient(ctx context.Context, client *http.Client) (*dto.Data, error) {
